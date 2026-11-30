@@ -1,0 +1,79 @@
+name: Something doesn't work
+description: A bug, a crash, or something that works differently than you expect.
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for telling us. Please [search the open issues](https://github.com/aelinapp/aelin/issues) first.
+        **Best help:** in Aelin, open **Settings › About › Diagnostics › Report a problem…**, save the report, and attach the `.zip` below. Names, IDs and addresses in it are replaced.
+  - type: textarea
+    id: did
+    attributes:
+      label: What you did
+      placeholder: Plugged in the Galaxy S20, clicked Mirror.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened instead
+      description: And about when. A screenshot or short video helps.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Aelin version
+      description: Settings › About.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: computer
+    attributes:
+      label: Computer
+      options:
+        - Mac
+        - Windows
+        - Linux
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - iPhone or iPad
+        - Android phone or tablet
+        - This computer's screen
+        - No device involved
+    validations:
+      required: true
+  - type: dropdown
+    id: link
+    attributes:
+      label: How it was connected
+      options:
+        - USB cable
+        - Wi-Fi (no cable)
+        - From another computer (network)
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report file
+      description: Drag the `.zip` from Report a problem here.
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Device model and system version, whether it happens every time, what you already tried.

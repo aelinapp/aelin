@@ -1,0 +1,25 @@
+name: Idea or request
+description: Something Aelin should do, or a device or system it should support.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: What you want to do
+      description: The task, in your own words. Not how Aelin should do it yet.
+      placeholder: Mirror my iPhone while it's on a call.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: What you do today instead
+  - type: dropdown
+    id: computer
+    attributes:
+      label: Computer
+      multiple: true
+      options:
+        - Mac
+        - Windows
+        - Linux
