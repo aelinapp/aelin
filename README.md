@@ -5,9 +5,9 @@
 <h1 align="center">Aelin</h1>
 
 <p align="center">
-  <b>Your phone, here in a blink.</b><br>
-  Aelin shows your iPhone, iPad or Android phone in a window on your Mac, Windows PC or Linux computer, with sound.<br>
-  Click and type on it, record it, or use it from another computer. Free beta, no account.
+  <b>Every device, anywhere, all at once.</b><br>
+  Aelin allows you to remotely control mobile devices (iOS, iPadOS, Android) and PC instances (macOS, Windows, Ubuntu) from anywhere in the world.<br/>
+  60FPS+, low latency, audio included, clipboard sharing, remote unlock and many more.
 </p>
 
 <p align="center">
